@@ -1,0 +1,16 @@
+# KiCad local state, locks and automatic backups
+*.kicad_prl
+~*.lck
+*-backups/
+fp-info-cache
+\#auto_saved_files\#
+_autosave-*
+
+# Generated outputs (renders, netlists, DRC/ERC reports, Freerouting files)
+build/
+logs/
+backups/
+
+# Python / macOS
+__pycache__/
+.DS_Store

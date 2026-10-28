@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "multi-sd-card-reader")(type "KiCad")(uri "${KIPRJMOD}/multi-sd-card-reader.kicad_sym")(options "")(descr "Project symbols: HD3SS3220, TPS2121"))
+)
