@@ -803,13 +803,38 @@
       {
         "filename": "multi-sd-card-reader.kicad_sch",
         "name": "multi-sd-card-reader",
-        "uuid": "00000000-0000-0000-0000-000000000000"
+        "uuid": "9a50bc69-2b02-50f8-b267-2a59f66241dc"
       }
     ],
     "used_designators": "",
     "variants": []
   },
-  "sheets": [],
+  "sheets": [
+    [
+      "9a50bc69-2b02-50f8-b267-2a59f66241dc",
+      "multi-sd-card-reader"
+    ],
+    [
+      "4048ec0b-6444-5b85-8861-7f95db3e0621",
+      "USB hub"
+    ],
+    [
+      "77c73bb0-fe6d-596f-93c4-d7c387dd3aa5",
+      "Reader 1"
+    ],
+    [
+      "35e2ecf5-36b8-523d-b12b-97a763aaa40d",
+      "Reader 2"
+    ],
+    [
+      "ca3f0c2d-5578-51e4-90fb-99a1501caeeb",
+      "Reader 3"
+    ],
+    [
+      "9acdb56f-e84d-541a-8c44-280f8114354a",
+      "Reader 4"
+    ]
+  ],
   "text_variables": {},
   "tuning_profiles": {
     "meta": {
