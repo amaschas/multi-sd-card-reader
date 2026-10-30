@@ -5101,12 +5101,6 @@
 		(uuid "054ee665-7be3-4960-bc5d-68605924e3fc")
 	)
 	(junction
-		(at 327.66 92.71)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "085d3e59-6846-400e-8185-0f6e25dc0548")
-	)
-	(junction
 		(at 119.38 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5159,12 +5153,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "330973d5-421b-452d-9fc7-e97f4425efab")
-	)
-	(junction
-		(at 327.66 100.33)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "33a6d310-4859-48a7-8b60-5082956ac694")
 	)
 	(junction
 		(at 261.62 104.14)
@@ -5243,12 +5231,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "746822f2-ae70-4d65-b666-b2dafcc1c137")
-	)
-	(junction
-		(at 69.85 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "7642a883-14ea-4171-b4f6-70ec05c8f019")
 	)
 	(junction
 		(at 91.44 241.3)
@@ -5363,12 +5345,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "d3728d94-c527-4930-9321-081da9d7040a")
-	)
-	(junction
-		(at 88.9 81.28)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "db5f5b2e-d36c-4c6a-984f-9afe959c2240")
 	)
 	(junction
 		(at 60.96 314.96)
@@ -6527,16 +6503,6 @@
 			(type default)
 		)
 		(uuid "57688e1f-94e4-48f3-af10-d66941484348")
-	)
-	(wire
-		(pts
-			(xy 88.9 88.9) (xy 69.85 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "588d76fb-f332-4ca9-b702-4c4bd1705224")
 	)
 	(wire
 		(pts
@@ -11086,87 +11052,6 @@
 			(project "multi-sd-card-reader"
 				(path "/9a50bc69-2b02-50f8-b267-2a59f66241dc"
 					(reference "#PWR0021")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 88.9 85.09 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "1fcc6457-e75d-5125-a398-94c1152ef2f4")
-		(property "Reference" "C10"
-			(at 85.09 83.82 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "1uF"
-			(at 85.09 86.36 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 88.9 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 88.9 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 88.9 85.09 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "6f076a82-373c-50fd-8d74-425a81bbe415")
-		)
-		(pin "2"
-			(uuid "d07cd923-4113-5082-97fe-ea8b63c6e37c")
-		)
-		(instances
-			(project "multi-sd-card-reader"
-				(path "/9a50bc69-2b02-50f8-b267-2a59f66241dc"
-					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -15892,87 +15777,6 @@
 			(project "multi-sd-card-reader"
 				(path "/9a50bc69-2b02-50f8-b267-2a59f66241dc"
 					(reference "#FLG1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 327.66 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "efdbd379-4d35-5ad2-824d-9b2cea843732")
-		(property "Reference" "C14"
-			(at 331.47 95.25 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 331.47 97.79 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
-			(at 327.66 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 327.66 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" ""
-			(at 327.66 96.52 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e4111535-7827-59fc-b40a-e66b7e100801")
-		)
-		(pin "2"
-			(uuid "3fd87f1f-667a-51d7-adc4-6905ad3a53ea")
-		)
-		(instances
-			(project "multi-sd-card-reader"
-				(path "/9a50bc69-2b02-50f8-b267-2a59f66241dc"
-					(reference "C14")
 					(unit 1)
 				)
 			)
