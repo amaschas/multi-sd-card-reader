@@ -5083,12 +5083,6 @@
 		(uuid "01b368ec-7a5b-4bc1-ab8b-db67656c7d6b")
 	)
 	(junction
-		(at 233.68 275.59)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "150efe32-1e91-4fb1-a476-2bcc83d600d5")
-	)
-	(junction
 		(at 167.64 99.06)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5111,6 +5105,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "1347f3cb-a64e-480e-aeff-8e99bcd92553")
+	)
+	(junction
+		(at 233.68 275.59)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "150efe32-1e91-4fb1-a476-2bcc83d600d5")
 	)
 	(junction
 		(at 195.58 246.38)
@@ -5456,16 +5456,6 @@
 	)
 	(wire
 		(pts
-			(xy 327.66 100.33) (xy 346.71 100.33)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04815dc4-ed7f-4be2-9bba-cd065528e74e")
-	)
-	(wire
-		(pts
 			(xy 523.24 246.38) (xy 518.16 246.38)
 		)
 		(stroke
@@ -5543,16 +5533,6 @@
 			(type default)
 		)
 		(uuid "0b0d3394-bd7a-44d6-9a93-6ea87808aaa2")
-	)
-	(wire
-		(pts
-			(xy 327.66 92.71) (xy 332.74 92.71)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "0b4d0970-716b-49b4-b9d9-6001b7c739e7")
 	)
 	(wire
 		(pts
@@ -5776,7 +5756,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 92.71) (xy 327.66 92.71)
+			(xy 317.5 92.71) (xy 332.74 92.71)
 		)
 		(stroke
 			(width 0)
@@ -5936,7 +5916,7 @@
 	)
 	(wire
 		(pts
-			(xy 69.85 76.2) (xy 69.85 88.9)
+			(xy 69.85 76.2) (xy 69.85 109.22)
 		)
 		(stroke
 			(width 0)
@@ -6486,7 +6466,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 81.28) (xy 83.82 81.28)
+			(xy 83.82 81.28) (xy 99.06 81.28)
 		)
 		(stroke
 			(width 0)
@@ -7146,16 +7126,6 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 81.28) (xy 88.9 81.28)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "92e1048c-7fc8-476b-a07f-872f4aec2434")
-	)
-	(wire
-		(pts
 			(xy 139.7 111.76) (xy 132.08 111.76)
 		)
 		(stroke
@@ -7333,16 +7303,6 @@
 			(type default)
 		)
 		(uuid "a07c8bb6-d357-47f9-a3aa-030052029e86")
-	)
-	(wire
-		(pts
-			(xy 69.85 88.9) (xy 69.85 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a2418003-2879-4182-a476-096e5bbe7f48")
 	)
 	(wire
 		(pts
@@ -8256,7 +8216,7 @@
 	)
 	(wire
 		(pts
-			(xy 317.5 100.33) (xy 327.66 100.33)
+			(xy 317.5 100.33) (xy 346.71 100.33)
 		)
 		(stroke
 			(width 0)
