@@ -39,8 +39,10 @@ The layout is built for repetition:
 - Every reader is one instance of `reader.kicad_sch`. Its references are numbered by
   block (U101…, U201…), and each instance has a PCB **placement rule area**
   ("Reader N") sourced from its sheet.
-- Each reader is a 34 mm block with its two sockets on the bottom edge, so the board
-  grows to the right one block at a time.
+- Each reader is a 34 mm block with its two sockets on the front edge. The 143 × 84 mm
+  board puts all eight slots in one row, with the hub centred behind the readers and
+  turned 45° so its port sides face the left and right pairs. USB-C is on the back
+  edge, behind the hub. `tools/floorplan.py` holds the placement rules.
 
 To add a reader:
 
@@ -96,17 +98,14 @@ These scripts overwrite the KiCad files, so don't rerun them once you've edited 
 
 ## Status and things to verify before ordering
 
-- [ ] **Partly autorouted (Freerouting, 30 passes).** 191 connections are still
-      unrouted:
-      - About 70 are GND/+5V/+1V1/+3V3/VBUS pads that never got a via to their plane.
-      - The rest are mostly local nets packed around the GL3224s.
+- [ ] **Unrouted.** The board was re-floorplanned (front-row slots, central hub), so all
+      tracks and vias are gone. Placement is rough inside each block and needs a pass
+      before routing:
+      - Tuck each reader's crystal and caps clear of its USB pins.
+      - Tidy the hub's support parts.
 
-      DRC has 0 clearance and width errors. 59 tracks are within 0.5 mm of the edge,
-      mostly the microSD shield pads.
-
-      Freerouting routes the USB pairs as unrelated single traces. Re-route the
-      `USB_SS`/`USB2` classes with the diff-pair router. The pre-routing board is
-      in `backups/`.
+      Then route the `USB_SS`/`USB2` classes by hand with the diff-pair router, and
+      route the rest. The board from before the floorplan change is in `backups/`.
 - [ ] **Net classes live in `.kicad_pro`.** A KiCad window that had the project open
       before they were added rewrites them away. After quitting KiCad, run
       `python3 tools/apply_rules.py` once before reopening.
