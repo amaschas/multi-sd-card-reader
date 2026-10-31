@@ -6599,7 +6599,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "W25X20CLSN"
+		(property "Value" "W25X20CLUXIG"
 			(at 86.36 260.35 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6610,7 +6610,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
+		(property "Footprint" "Package_SON:Winbond_USON-8-1EP_3x2mm_P0.5mm_EP0.2x1.6mm"
 			(at 78.74 248.92 0)
 			(hide yes)
 			(show_name no)
