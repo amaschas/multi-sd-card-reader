@@ -24,7 +24,9 @@ PATTERNS = {
     "USB_SS": ["*SSTX_*", "*SSRX_*", "/C_TX?_*", "/C_RX?_*", "/M_TX?_*", "*/TXAC_*", "*/RXAC_*"],
     "USB2": ["/USB_D?", "*_D_P", "*_D_N"],
     "Power_HC": ["VBUS", "+5VA"],
-    "Power": ["+5V", "+3V3", "+1V1", "GND", "/SW_1V1"],
+    "Power": ["+5V", "+3V3", "+1V1", "GND", "/SW_1V1",
+              # GL3224 regulator outputs and card supplies, one set per reader sheet
+              "*/V33", "*/V12", "*/CARD?_VDD", "*/VUHS?"],
 }
 
 
