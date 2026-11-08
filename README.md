@@ -83,8 +83,11 @@ Each passive is drawn beside the IC pin it serves and wired to it:
 - Decoupling hangs from a rail off the power pins.
 - Crystals and dividers bridge their two pins.
 
-Nets that cross between sheets or ICs, such as the hub ports and the SD bus to the
-sockets, use labels.
+The USB-C front end on the root sheet is wired end to end: J1 → TPD4E05U06 ESD arrays
+(their NC pins tied to the line, as the flow-through layout runs the trace across them) →
+AC caps → HD3SS3220 → hub sheet. Each of those wires carries one label that names its net,
+which the net classes match on. Other nets that cross between sheets or ICs, such as the
+hub ports and the SD bus to the sockets, use labels.
 
 ## Regenerating
 

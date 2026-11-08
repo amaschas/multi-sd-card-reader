@@ -13,4 +13,5 @@ backups/
 
 # Python / macOS
 __pycache__/
+.venv/
 .DS_Store

@@ -47,7 +47,8 @@ HUB = (72.0, 37.0, 45.0)        # x, y, orientation: DN1/2 face down-left, DN3/4
 MUX = (67.0, 25.0)              # HD3SS3220; the root sheet's USB parts turn with it, J1 to the back edge
 POWER_DX = -5.0                 # power section (template y < 16): shifted only
 TEMPLATE = 4                    # reader block whose local placement is copied
-AREA_DEPTH = 39.0               # Reader rule areas: front edge back to here (clear of the hub)
+AREA_DEPTH = 39.5               # Reader rule areas: front edge back to here (clear of U901)
+AREA_OVERHANG = 6.0             # ...and past the front edge, to take in the overhanging sockets
 # +1V1 island on In2: under the hub, with a strip back to the buck (U6/L1).
 ISLAND_1V1 = [(36, 2), (52, 2), (52, 24), (86, 24), (86, 49), (58, 49), (58, 30), (36, 30)]
 # Hub support parts, relative to a hub at 90 degrees (rotated with it; the
@@ -221,7 +222,7 @@ def main():
             if z.GetIsRuleArea() and name.startswith("Reader "):
                 x0 = slot_x[int(name.split()[1])] - SOCK_PITCH / 2
                 outline(z, [(x0, H - AREA_DEPTH), (x0 + 2 * SOCK_PITCH, H - AREA_DEPTH),
-                            (x0 + 2 * SOCK_PITCH, H), (x0, H)])
+                            (x0 + 2 * SOCK_PITCH, H + AREA_OVERHANG), (x0, H + AREA_OVERHANG)])
             elif not z.GetIsRuleArea():
                 outline(z, ISLAND_1V1 if z.GetNetname() == "+1V1" else box)
 
