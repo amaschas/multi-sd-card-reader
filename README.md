@@ -39,7 +39,7 @@ The layout is built for repetition:
 - Every reader is one instance of `reader.kicad_sch`. Its references are numbered by
   block (U101…, U201…), and each instance has a PCB **placement rule area**
   ("Reader N") sourced from its sheet.
-- Each reader is a 34 mm block with its two sockets on the front edge. The 143 × 84 mm
+- Each reader is a 37 mm block with its two sockets on the front edge, 4.3 mm apart, with its activity LED between them. The 163 × 83.6 mm
   board puts all eight slots in one row, with the hub centred behind the readers and
   turned 45° so its port sides face the left and right pairs. USB-C is on the back
   edge, behind the hub. `tools/floorplan.py` holds the placement rules.
