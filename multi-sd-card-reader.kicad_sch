@@ -6,6 +6,8 @@
 	(paper "A2")
 	(title_block
 		(title "Multi microSD card reader")
+		(date "2026-11-11")
+		(rev "A")
 	)
 	(lib_symbols
 		(symbol "Connector:Barrel_Jack"
@@ -5065,16 +5067,256 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "Power: USB-C VBUS or 5V aux (aux wins) -> TPS2121 -> +5V. GL3224s run straight from +5V.\n+1V1 (hub core, ~0.8A) comes up first; +3V3 LDO EN is RC-delayed so VDD5/VDD come up before VCC33.\nHOST_CUR_OUT1/OUT2 report the host's Type-C current advert (OUT2 low = 3A).\nTo add slots: add a Reader sheet per free hub port, or a second hub sheet on a downstream port."
+	(rectangle
+		(start 16.51 90.17)
+		(end 64.77 130.81)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2c8fa00e-782c-5c19-91c9-c16ab83ed719")
+	)
+	(rectangle
+		(start 19.05 351.79)
+		(end 102.87 389.89)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "5c4de92c-275b-5b94-a9a0-21c5561baa9f")
+	)
+	(rectangle
+		(start 67.31 52.07)
+		(end 215.9 172.72)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "60c06789-5c8c-5a19-9d86-79a92b6eef3c")
+	)
+	(rectangle
+		(start 236.22 78.74)
+		(end 349.25 146.05)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "615a2bbc-8766-522d-8f7f-0df5ff57216b")
+	)
+	(rectangle
+		(start 48.26 175.26)
+		(end 157.48 332.74)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "78add593-ba3d-503b-83fc-875c4684860f")
+	)
+	(rectangle
+		(start 160.02 223.52)
+		(end 354.33 335.28)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "b996347c-1546-59eb-bdfc-1d61303afbfa")
+	)
+	(rectangle
+		(start 369.57 87.63)
+		(end 443.23 143.51)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e8735001-8529-5898-a577-1afdcfcfe272")
+	)
+	(text "+1V1 BUCK - TLV62569"
 		(exclude_from_sim no)
-		(at 25.4 20.32 0)
+		(at 237.72 82.94 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "3a562911-9835-547d-a81d-6b89fe869eaf")
+	)
+	(text "Aux 5 V has priority over USB VBUS.\nCurrent limit: R11 (44.2k) = approx. 2.5 A."
+		(exclude_from_sim no)
+		(at 68.81 57.57 0)
 		(effects
 			(font
 				(size 1.27 1.27)
+				(italic yes)
 			)
-			(justify left)
+			(justify left top)
 		)
-		(uuid "b87cb3af-1815-4230-8b12-285e75b59694")
+		(uuid "4bde66ec-70af-52ce-b75b-36527891e7e9")
+	)
+	(text "+3V3 LDO - AP2112K-3.3"
+		(exclude_from_sim no)
+		(at 371.07 91.83 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "65c280ec-f12c-53c4-ac89-d0dd2df72145")
+	)
+	(text "Vout = 0.6 V x (1 + R13/R14) = 1.10 V. Hub core supply."
+		(exclude_from_sim no)
+		(at 237.72 144.75 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "7cd4e96f-8859-5d0a-b8e4-6d5a70c5b8df")
+	)
+	(text "USB-C RECEPTACLE AND ESD"
+		(exclude_from_sim no)
+		(at 49.76 179.46 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "8fc067c6-4b99-53e4-92be-0f56cc14558a")
+	)
+	(text "U4: ESD on D+/D-. U2, U3: ESD on the SuperSpeed pairs.\nD1: VBUS TVS."
+		(exclude_from_sim no)
+		(at 49.76 331.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a8d8fa83-ade1-5dd5-892f-377234be071b")
+	)
+	(text "TYPE-C PORT CONTROLLER AND SS MUX - HD3SS3220"
+		(exclude_from_sim no)
+		(at 161.52 227.72 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c2e3e2d4-03cb-5de3-9c81-5516313747e7")
+	)
+	(text "POWER SOURCE SELECT - TPS2121"
+		(exclude_from_sim no)
+		(at 68.81 56.27 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "c3269ff4-fd25-5c58-a27c-3a7d5678c24a")
+	)
+	(text "EN delayed by R15/C16 (about 100 ms)."
+		(exclude_from_sim no)
+		(at 371.07 142.21 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "cb8153bd-de2e-5b1d-a979-4718af14c060")
+	)
+	(text "NOTES\n1. Power: USB-C VBUS or 5 V aux (aux wins) -> TPS2121 -> +5V. The GL3224 readers run straight from +5V.\n2. Sequencing: +1V1 (hub core, ~0.8 A) comes up first; the +3V3 LDO enable is RC-delayed so VDD5/VDD rise before VCC33.\n3. To add slots: add a Reader sheet per free hub port, or a second hub sheet on a downstream port."
+		(exclude_from_sim no)
+		(at 25.4 15 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "d349f978-fc96-5204-bf5e-1bcc73f7f5c4")
+	)
+	(text "POWER FLAGS AND MOUNTING HOLES"
+		(exclude_from_sim no)
+		(at 20.55 355.99 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "dc315979-c934-5baf-bec0-4a268693d0d8")
+	)
+	(text "USB HUB (sheet 2) AND READERS 1-4 (sheets 3-6)"
+		(exclude_from_sim no)
+		(at 370.84 226 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "debd618a-d9e3-5b6e-a38c-e4b099251064")
+	)
+	(text "C1-C4: TX AC coupling.\nHOST_CUR_OUT1/OUT2: host Type-C current advert (OUT2 low = 3 A)."
+		(exclude_from_sim no)
+		(at 161.52 333.98 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(italic yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "e31c0067-2376-5507-baf8-89ea694473f3")
+	)
+	(text "AUX 5 V INPUT"
+		(exclude_from_sim no)
+		(at 18.01 94.37 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "f9d7174b-0327-5318-b847-64c112566327")
 	)
 	(junction
 		(at 274.32 317.5)

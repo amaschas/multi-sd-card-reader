@@ -6,6 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "microSD reader (GL3224, 2 slots)")
+		(date "2026-11-11")
+		(rev "A")
 	)
 	(lib_symbols
 		(symbol "Connector:Micro_SD_Card_Det_Hirose_DM3AT"
@@ -2785,16 +2787,136 @@
 			(embedded_fonts no)
 		)
 	)
-	(text "One GL3224 = 2 microSD slots (two LUNs). Instantiated once per hub port.\nV33 / V12 / VUHS are the GL3224's internal regulator outputs: do not tie to board rails.\nFlash U2 is optional (DNP): fit it only if mask-ROM firmware needs replacing.\nCheck DM3AT detect switch polarity: CDZ must read 0 with a card inserted."
+	(rectangle
+		(start 290.83 167.64)
+		(end 373.38 224.79)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "13be9161-68dd-545a-a17d-b1306c4da980")
+	)
+	(rectangle
+		(start 13.97 218.44)
+		(end 101.6 281.94)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "2fcd3819-c985-5906-94f2-13d24165481b")
+	)
+	(rectangle
+		(start 19.05 36.83)
+		(end 62.23 57.15)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "ac48cb34-27b9-53d9-a1c7-5f7907bfe7ab")
+	)
+	(rectangle
+		(start 290.83 101.6)
+		(end 373.38 158.75)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c9c9d709-3f8c-56fc-b5f3-cb455b8a8c53")
+	)
+	(rectangle
+		(start 83.82 60.96)
+		(end 262.89 215.9)
+		(stroke
+			(width 0.25)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "db778067-e0a5-5c5e-8da8-4f784ebd6cbc")
+	)
+	(text "OPTIONAL FIRMWARE FLASH (NOT FITTED)"
 		(exclude_from_sim no)
-		(at 25.4 20.32 0)
+		(at 15.47 280.44 0)
 		(effects
 			(font
-				(size 1.27 1.27)
+				(size 2 2)
+				(bold yes)
 			)
-			(justify left)
+			(justify left bottom)
 		)
-		(uuid "ae883f82-6fd5-408f-98a8-596522ee825f")
+		(uuid "1f4dff3f-2734-5567-b8cb-57f4eee93d5a")
+	)
+	(text "CARD READER CONTROLLER - GL3224"
+		(exclude_from_sim no)
+		(at 85.32 65.16 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "4d568d4c-ac5a-5859-9f5b-f9b898bcd9c3")
+	)
+	(text "POWER FLAGS"
+		(exclude_from_sim no)
+		(at 20.55 41.03 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "556c421e-3970-53c2-952b-7368f6220c98")
+	)
+	(text "microSD SLOT A"
+		(exclude_from_sim no)
+		(at 292.33 105.8 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "711d282e-e1e9-5112-a386-365efed9f24f")
+	)
+	(text "microSD SLOT B"
+		(exclude_from_sim no)
+		(at 292.33 171.84 0)
+		(effects
+			(font
+				(size 2 2)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "82db4042-fc6e-5c5d-afc3-ca878f63563f")
+	)
+	(text "NOTES\n1. One GL3224 serves two microSD slots (two LUNs). This sheet is used once per hub port.\n2. V33 / V12 / VUHS are the GL3224's internal regulator outputs: do not tie them to board rails.\n3. The SPI flash is optional (not fitted): fit it only if the mask-ROM firmware needs replacing.\n4. Check the DM3AT detect-switch polarity: the CD pins must read 0 with a card inserted."
+		(exclude_from_sim no)
+		(at 25.4 15 0)
+		(effects
+			(font
+				(size 1.5 1.5)
+			)
+			(justify left top)
+		)
+		(uuid "a23691e7-6b71-5909-bb33-40924f5d6b3d")
 	)
 	(junction
 		(at 260.35 156.21)
