@@ -5,8 +5,8 @@
 	(uuid "9a50bc69-2b02-50f8-b267-2a59f66241dc")
 	(paper "A2")
 	(title_block
-		(title "Multi microSD card reader")
-		(date "2026-11-11")
+		(title "Multi microSD Card Reader")
+		(date "2026-11-19")
 		(rev "A")
 	)
 	(lib_symbols
@@ -13867,7 +13867,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPD4E05U06"
+		(property "Value" "ESD7104MUTAG"
 			(at 144.78 220.98 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13889,7 +13889,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138714"
+		(property "LCSC" "C328026"
 			(at 134.62 219.71 0)
 			(effects
 				(font
@@ -14984,7 +14984,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPD4E05U06"
+		(property "Value" "ESD7104MUTAG"
 			(at 144.78 259.08 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15006,7 +15006,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138714"
+		(property "LCSC" "C328026"
 			(at 134.62 257.81 0)
 			(effects
 				(font
@@ -17250,7 +17250,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "TPD4E05U06"
+		(property "Value" "ESD7104MUTAG"
 			(at 144.78 304.8 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -17272,7 +17272,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138714"
+		(property "LCSC" "C328026"
 			(at 134.62 303.53 0)
 			(effects
 				(font

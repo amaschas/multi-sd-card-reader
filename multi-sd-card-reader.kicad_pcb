@@ -7,6 +7,11 @@
 		(legacy_teardrops no)
 	)
 	(paper "A4")
+	(title_block
+		(title "Multi microSD Card Reader")
+		(date "2026-11-19")
+		(rev "A")
+	)
 	(layers
 		(0 "F.Cu" signal)
 		(4 "In1.Cu" signal)
@@ -635,7 +640,7 @@
 				)
 			)
 		)
-		(property "Value" "TPD4E05U06"
+		(property "Value" "ESD7104MUTAG"
 			(at 0.01829 2.5 90)
 			(layer "F.Fab")
 			(uuid "4dabad3c-f51c-4090-941e-ad9eee964076")
@@ -672,7 +677,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138714"
+		(property "LCSC" "C328026"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12089,7 +12094,7 @@
 				)
 			)
 		)
-		(property "Value" "TPD4E05U06"
+		(property "Value" "ESD7104MUTAG"
 			(at 0.01829 2.5 90)
 			(layer "F.Fab")
 			(uuid "f5a3dfb6-4ccc-4219-bc92-e2b56e91d0a7")
@@ -12126,7 +12131,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138714"
+		(property "LCSC" "C328026"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -33646,7 +33651,7 @@
 				)
 			)
 		)
-		(property "Value" "TPD4E05U06"
+		(property "Value" "ESD7104MUTAG"
 			(at 0.01829 2.5 90)
 			(layer "F.Fab")
 			(uuid "15add265-4bea-401e-ad43-573ba1b2eb0f")
@@ -33683,7 +33688,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C138714"
+		(property "LCSC" "C328026"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -49290,6 +49295,18 @@
 		)
 		(layer "Edge.Cuts")
 		(uuid "4be86b41-2e1a-4195-83b3-2e95f3224bb0")
+	)
+	(gr_text "${TITLE} Rev ${REVISION}  ${ISSUE_DATE}"
+		(at 101.4 66.2 0)
+		(layer "F.SilkS")
+		(uuid "37ddceb8-9700-44a0-87fb-63b69a47ef49")
+		(effects
+			(font
+				(size 1.5 1.5)
+				(thickness 0.27)
+				(bold yes)
+			)
+		)
 	)
 	(segment
 		(start 151.875223 100.700349)

@@ -6,8 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "microSD reader (GL3224, 2 slots)")
-		(date "2026-11-11")
+		(date "2026-11-19")
 		(rev "A")
+		(comment 1 "Multi microSD Card Reader")
 	)
 	(lib_symbols
 		(symbol "Connector:Micro_SD_Card_Det_Hirose_DM3AT"

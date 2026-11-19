@@ -6,8 +6,9 @@
 	(paper "A3")
 	(title_block
 		(title "USB 3.0 hub (TUSB8041)")
-		(date "2026-11-11")
+		(date "2026-11-19")
 		(rev "A")
+		(comment 1 "Multi microSD Card Reader")
 	)
 	(lib_symbols
 		(symbol "Device:C"
