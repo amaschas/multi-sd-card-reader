@@ -10365,6 +10365,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C5291811"
+			(at 308.61 92.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 308.61 92.71 0)
 			(hide yes)
@@ -10455,6 +10464,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 88.9 130.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -10611,6 +10629,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 167.64 245.11 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 167.64 245.11 0)
 			(hide yes)
@@ -10692,6 +10719,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25750"
+			(at 304.8 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 304.8 121.92 0)
 			(hide yes)
@@ -10771,6 +10807,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 381 115.57 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -11076,6 +11121,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 387.35 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 387.35 106.68 0)
 			(hide yes)
@@ -11157,6 +11211,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C1779"
+			(at 256.54 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 256.54 107.95 0)
 			(hide yes)
@@ -11236,6 +11299,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C25895"
+			(at 195.58 116.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -11393,6 +11465,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 393.7 120.65 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 393.7 120.65 0)
 			(hide yes)
@@ -11472,6 +11553,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 195.58 129.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -11555,6 +11645,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C223993"
+			(at 43.18 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 43.18 104.14 0)
 			(hide yes)
@@ -11631,6 +11730,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 167.64 255.27 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -12019,6 +12127,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C51118"
+			(at 403.86 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 403.86 106.68 0)
 			(hide yes)
@@ -12106,6 +12223,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 167.64 300.99 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 167.64 300.99 0)
 			(hide yes)
@@ -12185,6 +12311,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C15850"
+			(at 317.5 96.52 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -12490,6 +12625,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C1779"
+			(at 106.68 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -12800,6 +12944,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 88.9 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 88.9 105.41 0)
 			(hide yes)
@@ -12881,6 +13034,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25896"
+			(at 109.22 123.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 109.22 123.19 0)
 			(hide yes)
@@ -12960,6 +13122,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C141836"
+			(at 271.78 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -13129,6 +13300,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C52923"
+			(at 419.1 107.95 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 419.1 107.95 0)
 			(hide yes)
@@ -13208,6 +13388,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C52923"
+			(at 88.9 72.39 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -13445,6 +13634,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25744"
+			(at 185.42 104.14 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 185.42 104.14 0)
 			(hide yes)
@@ -13602,6 +13800,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 294.64 114.3 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 294.64 114.3 0)
 			(hide yes)
@@ -13680,6 +13887,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C138714"
+			(at 134.62 219.71 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -13786,6 +14002,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C165155"
+			(at 274.32 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -14032,6 +14257,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C602037"
+			(at 195.58 86.36 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 195.58 86.36 0)
 			(hide yes)
@@ -14267,6 +14501,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C1525"
+			(at 332.74 237.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 332.74 237.49 0)
 			(hide yes)
@@ -14343,6 +14586,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 167.64 290.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -14497,6 +14749,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C11702"
+			(at 429.26 110.49 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -14656,6 +14917,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25896"
+			(at 99.06 143.51 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 99.06 143.51 0)
 			(hide yes)
@@ -14734,6 +15004,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C138714"
+			(at 134.62 257.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -14820,7 +15099,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "900k"
+		(property "Value" "909k"
 			(at 325.12 269.24 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -14840,6 +15119,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C25799"
+			(at 322.58 267.97 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -14998,6 +15286,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C485916"
+			(at 152.4 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -15186,6 +15483,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C223993"
+			(at 91.44 189.23 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 91.44 189.23 0)
 			(hide yes)
@@ -15268,6 +15574,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25741"
+			(at 203.2 307.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 203.2 307.34 0)
 			(hide yes)
@@ -15313,7 +15628,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "bdcef814-ecf3-5ea2-b527-1f139eaf2ef6")
 		(property "Reference" "J2"
@@ -15336,7 +15651,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Connector_BarrelJack:BarrelJack_CUI_PJ-063AH_Horizontal"
+		(property "Footprint" "Connector_BarrelJack:BarrelJack_Horizontal"
 			(at 25.4 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -15428,6 +15743,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C26974"
+			(at 119.38 97.79 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 119.38 97.79 0)
 			(hide yes)
@@ -15508,6 +15832,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C25741"
+			(at 213.36 294.64 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -15667,6 +16000,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C5119948"
+			(at 60.96 266.7 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 60.96 266.7 0)
 			(hide yes)
@@ -15816,6 +16158,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C1525"
+			(at 332.74 250.19 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -16282,6 +16633,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C25764"
+			(at 223.52 281.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 223.52 281.94 0)
 			(hide yes)
@@ -16437,6 +16797,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C25744"
+			(at 88.9 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
@@ -16903,6 +17272,15 @@
 				)
 			)
 		)
+		(property "LCSC" "C138714"
+			(at 134.62 303.53 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "Datasheet" ""
 			(at 134.62 303.53 0)
 			(hide yes)
@@ -17006,6 +17384,15 @@
 				(font
 					(size 1.27 1.27)
 				)
+			)
+		)
+		(property "LCSC" "C2286"
+			(at 429.26 121.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
 			)
 		)
 		(property "Datasheet" ""
