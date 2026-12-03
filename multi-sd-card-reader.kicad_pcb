@@ -23589,15 +23589,6 @@
 		(path "/80e65385-c92d-550b-8241-75de1685f89f")
 		(sheetname "/")
 		(sheetfile "multi-sd-card-reader.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "30" "8" "6" "7" "9" "10" "5" "4" "3" "22" "29" "12" "13" "28"
-					"31" "2" "1" "17" "16" "15" "14" "21" "20" "19" "18" "11" "25" "26"
-					"23" "24" "27"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24328,8 +24319,7 @@
 		(pad "31" thru_hole circle
 			(at -0.35 -1.35 90)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -24340,8 +24330,7 @@
 		(pad "31" thru_hole circle
 			(at -0.35 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -24352,8 +24341,7 @@
 		(pad "31" thru_hole circle
 			(at -0.35 1.35 90)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -24364,7 +24352,6 @@
 		(pad "31" smd rect
 			(at 0 0 90)
 			(size 1.2 3.2)
-			(property pad_prop_heatsink)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(pinfunction "EP_31")
@@ -24375,7 +24362,6 @@
 		(pad "31" smd rect
 			(at 0 0 90)
 			(size 1.2 3.2)
-			(property pad_prop_heatsink)
 			(layers "B.Cu")
 			(net "GND")
 			(pinfunction "EP_31")
@@ -24386,8 +24372,7 @@
 		(pad "31" thru_hole circle
 			(at 0.35 -1.35 90)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -24398,8 +24383,7 @@
 		(pad "31" thru_hole circle
 			(at 0.35 0 90)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -24410,8 +24394,7 @@
 		(pad "31" thru_hole circle
 			(at 0.35 1.35 90)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -27661,17 +27644,6 @@
 		(path "/4048ec0b-6444-5b85-8861-7f95db3e0621/63895fc9-3034-54a2-8576-2b0a657ab8b1")
 		(sheetname "/USB hub/")
 		(sheetfile "hub.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "48" "50" "62" "61" "55" "56" "58" "59" "53" "54" "64" "38" "37"
-					"39" "40" "41" "42" "45" "49" "63" "52" "34" "16" "57" "51" "31" "28"
-					"21" "65" "13" "8" "5" "60" "3" "4" "6" "7" "1" "2" "36" "46" "11" "12"
-					"14" "15" "9" "10" "35" "47" "19" "20" "22" "23" "17" "18" "33" "44"
-					"26" "27" "29" "30" "24" "25" "32" "43"
-				)
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28744,8 +28716,7 @@
 		(pad "65" thru_hole circle
 			(at -2.75 -2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28756,8 +28727,7 @@
 		(pad "65" thru_hole circle
 			(at -2.75 -1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28768,8 +28738,7 @@
 		(pad "65" thru_hole circle
 			(at -2.75 0 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28780,8 +28749,7 @@
 		(pad "65" thru_hole circle
 			(at -2.75 1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28792,8 +28760,7 @@
 		(pad "65" thru_hole circle
 			(at -2.75 2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28804,8 +28771,7 @@
 		(pad "65" thru_hole circle
 			(at -1.375 -2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28816,8 +28782,7 @@
 		(pad "65" thru_hole circle
 			(at -1.375 -1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28828,8 +28793,7 @@
 		(pad "65" thru_hole circle
 			(at -1.375 0 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28840,8 +28804,7 @@
 		(pad "65" thru_hole circle
 			(at -1.375 1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28852,8 +28815,7 @@
 		(pad "65" thru_hole circle
 			(at -1.375 2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28864,8 +28826,7 @@
 		(pad "65" thru_hole circle
 			(at 0 -2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28876,8 +28837,7 @@
 		(pad "65" thru_hole circle
 			(at 0 -1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28888,8 +28848,7 @@
 		(pad "65" thru_hole circle
 			(at 0 0 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28900,7 +28859,6 @@
 		(pad "65" smd rect
 			(at 0 0 45)
 			(size 6 6)
-			(property pad_prop_heatsink)
 			(layers "F.Cu" "F.Mask")
 			(net "GND")
 			(pinfunction "VSS_65")
@@ -28911,7 +28869,6 @@
 		(pad "65" smd rect
 			(at 0 0 45)
 			(size 6 6)
-			(property pad_prop_heatsink)
 			(layers "B.Cu")
 			(net "GND")
 			(pinfunction "VSS_65")
@@ -28922,8 +28879,7 @@
 		(pad "65" thru_hole circle
 			(at 0 1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28934,8 +28890,7 @@
 		(pad "65" thru_hole circle
 			(at 0 2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28946,8 +28901,7 @@
 		(pad "65" thru_hole circle
 			(at 1.375 -2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28958,8 +28912,7 @@
 		(pad "65" thru_hole circle
 			(at 1.375 -1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28970,8 +28923,7 @@
 		(pad "65" thru_hole circle
 			(at 1.375 0 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28982,8 +28934,7 @@
 		(pad "65" thru_hole circle
 			(at 1.375 1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -28994,8 +28945,7 @@
 		(pad "65" thru_hole circle
 			(at 1.375 2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -29006,8 +28956,7 @@
 		(pad "65" thru_hole circle
 			(at 2.75 -2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -29018,8 +28967,7 @@
 		(pad "65" thru_hole circle
 			(at 2.75 -1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -29030,8 +28978,7 @@
 		(pad "65" thru_hole circle
 			(at 2.75 0 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -29042,8 +28989,7 @@
 		(pad "65" thru_hole circle
 			(at 2.75 1.375 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
@@ -29054,8 +29000,7 @@
 		(pad "65" thru_hole circle
 			(at 2.75 2.75 45)
 			(size 0.5 0.5)
-			(drill 0.2)
-			(property pad_prop_heatsink)
+			(drill 0.3)
 			(layers "*.Cu")
 			(remove_unused_layers no)
 			(net "GND")
