@@ -26,7 +26,7 @@ PARTS = {
     ("SMAJ6.0A", "D_SMA"): "C223993",  # Littelfuse SMAJ6.0A
     ("PWR", "LED_0603_1608Metric"): "C2286",   # KENTO KT-0603R red (Basic)
     ("ACT", "LED_0603_1608Metric"): "C2286",
-    ("USB-C 3.x", "USB_C_Receptacle_Amphenol_12401610E4-2A"): "C5119948",
+    ("USB-C 3.x", "USB_C_Receptacle_Amphenol_12401610E4-2A"): "C3197666",  # 12401598E4#2A: same land pattern as 12401610E4#2A
     ("microSD A", "microSD_HC_Hirose_DM3AT-SF-PEJM5"): "C114218",
     ("microSD B", "microSD_HC_Hirose_DM3AT-SF-PEJM5"): "C114218",
     ("2.2uH", "L_Cenker_CKCS4020"): "C5291811",  # Cenker CKCS4020-2.2uH/N, Isat 3.4A
