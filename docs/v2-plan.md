@@ -1,0 +1,75 @@
+# v2 plan
+
+v2 starts from Rev A as ordered (main at `9675518`). It replaces the earlier
+two-hub / mezzanine design on the `board-stacking` branch.
+
+## Decided
+
+| Topic | Decision | Why |
+|---|---|---|
+| Hub | **USB5807C** (C628616), replacing the TUSB8041 | 7 × USB 3.2 Gen 1 ports, and LCSC stocks it. The USB5806C would need JLC global sourcing. |
+| I²C for the RGB LEDs | **MCP2221A** USB-to-I²C bridge on a spare hub port | The USB5807C's SMBus is slave only, with no USB-to-I²C bridge (DS00003182A, SMBus pin description and §3.5.1 CFG_STRAP). The MCP2221A is a USB HID device, so it needs no driver on macOS, Windows or Linux. |
+| Chain output | **USB-C** downstream port | One cable type everywhere, and power can pass to the next board. |
+| Power input | **USB-C power input at 5 V / 3 A** replaces the barrel jack | A second USB-C port, sink only. Host VBUS stays as the other input to the TPS2121 power path. No new regulator. |
+| Chain power | **Each board has its own power supply** | Chain-out supplies 5 V VBUS advertising 1.5 A, so the link is valid and a lightly loaded board can run from it. Chains of any length up to the hub limit. |
+| Power input CC | **5.1 kΩ Rd on CC1/CC2, plus a CH224K footprint left DNP** | Resistors get 5 V from any charger. Fit the CH224K (set for 5 V) later if a charger only offers 3 A through PD. |
+| LED controller | **IS31FL3236A-QFLS2-TR** (C246443, QFN-44) | 36 current-sink channels: 8 RGB LEDs use 24, leaving 12 spare. One chip, one I²C address. |
+| RGB LEDs | **SZYY1615RGB-B** (C3029071), 1.6 × 1.5 mm, **common anode**, one next to each socket | Pin 4 = common anode, 1 = R, 2 = G, 3 = B (datasheet p. 2). About $0.05, about 88k in stock. Anodes to +5 V so blue and green have headroom above their ~3 V Vf. |
+| Rev A LEDs | **Keep** the 4 green ACT LEDs (GL3224 `LED_DRV`) and the PWR LED | They work with no host software. The IS31FL3236A starts in shutdown, so the RGB LEDs stay dark until the host program runs. |
+| Chain length | **Up to 5 boards** on a host root port | Each board is one hub tier. Fewer if an external hub sits in between. |
+
+### Hub port map (draft)
+
+| Port | Use |
+|---|---|
+| 1–4 | GL3224 readers (as Rev A) |
+| 5 | Chain out (USB-C, USB 3 + USB 2) |
+| 6 | MCP2221A (USB 2 only) |
+| 7 | Spare, or disabled with the PRT_DIS straps |
+
+## Features to add
+
+1. **USB5807C hub.** 100-pin VQFN 12 × 12 mm, 0.4 mm pitch. Needs:
+   - a 25 MHz crystal
+   - 3.3 V and **1.2 V** rails: Rev A's buck makes 1.1 V, so change its feedback divider
+   - CFG_STRAP, PRT_DIS and CFG_BC_EN straps
+   - a new KiCad symbol and the `VQFN-100-1EP_12x12mm_P0.4mm_EP8x8mm` footprint
+
+   The upstream USB-C side keeps the HD3SS3220.
+2. **ESD on the SD lines.** 2 × ESD7104 per slot covers CLK, CMD, DAT0–3 and card detect. That's 16 parts in total.
+3. **RGB LEDs.** The MCP2221A (C130462, TSSOP-14) drives an IS31FL3236A over I²C. That drives 8 common-anode 1615 RGB LEDs, one per slot. A host program sets the colours.
+   - Set the IS31FL3236A's channel current with its R_EXT resistor, and its I²C address with AD.
+   - Pull-ups on SDA/SCL.
+   - Spare MCP2221A GP pins: the IS31FL3236A's SDB (hardware shutdown), and possibly an I²C activity LED.
+   - The 12 spare channels could drive an RGB status LED (e.g. chain position or power source) or stay unused.
+4. **USB-C chain output.**
+   - A second HD3SS3220 with PORT set for DFP handles CC and the SuperSpeed mux.
+   - A VBUS source switch is enabled from its ID pin.
+5. **USB-C power input (5 V / 3 A).** A sink-only USB-C port into the existing dual-input power path (TPS2121). The power input takes priority over host VBUS.
+   - 5.1 kΩ Rd on CC1/CC2 gets 5 V from any charger. The charger's Rp says whether 3 A is allowed.
+   - A CH224K footprint, DNP, set for 5 V. Fitting it gets 3 A from chargers that only offer it through PD. The Rd resistors and the CH224K must not both load CC: put the Rd resistors on 0 Ω-selectable pads, or use the CH224K's own Rd.
+6. **Test points.**
+   - Rails: VBUS, +5V, +3V3, +1V2, the power-path input and output.
+   - Status signals: PWR_ST, CC_DIR, HOST_CUR_OUT1/2, hub RESET_N.
+   - Reader 1: V33, V12, VUHS1/2, CARD1/2_VDD, A_CD/B_CD.
+   - Several GND points.
+
+   Use `TestPoint_Pad_D1.0mm`/`D1.5mm` pads, plus Keystone 5015 loops for GND and the main rails. No test points on high-speed lines or crystals.
+
+## Still to decide
+
+| # | Decision | Options / notes |
+|---|---|---|
+| 1 | Chain-out VBUS switch | Current-limited load switch, sized for the 1.5 A advertised; check LCSC stock |
+| 2 | Power-path priority and behaviour | Power input over host VBUS. What the board does on host power alone: run anyway, or flag low power on an LED. |
+| 3 | Power budget | Measure Rev A (4 readers + 8 cards + hub) to confirm 5 V / 3 A is enough with margin |
+| 4 | Spare LED channels | RGB status LED on the 12 spare IS31FL3236A channels, or leave them unused |
+| 5 | Board size and shape | Keep 172 × 84 mm, or change it for the chain-out port, power input and LEDs |
+| 6 | Old stacking work | Remove `stacking.kicad_sch` and `tools/build_stacking.py` from main's working tree. The `board-stacking` branch keeps the history. |
+
+## To check before layout
+
+- Stock checked 2026-12-04 (JLC parts search): IS31FL3236A C246443 4,303; MCP2221A-I/ST C130462 342; SZYY1615RGB-B C3029071 87,923; ESD7104MUTAG C2987068 51,582; **CH224K C970725 0** (DNP, so OK for now).
+- Still to check: the second HD3SS3220 and the chain-out VBUS switch.
+- USB5807C reference schematic: decoupling, VBUS_DET, RESET_N, SUSP_IND.
+- The MCP2221A's GP pins: spare GPIO, or an I²C activity indicator.
