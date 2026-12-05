@@ -16,6 +16,7 @@ two-hub / mezzanine design on the `board-stacking` branch.
 | LED controller | **IS31FL3236A-QFLS2-TR** (C246443, QFN-44) | 36 current-sink channels: 8 RGB LEDs use 24, leaving 12 spare. One chip, one I²C address. |
 | RGB LEDs | **SZYY1615RGB-B** (C3029071), 1.6 × 1.5 mm, **common anode**, one next to each socket | Pin 4 = common anode, 1 = R, 2 = G, 3 = B (datasheet p. 2). About $0.05, about 88k in stock. Anodes to +5 V so blue and green have headroom above their ~3 V Vf. |
 | Rev A LEDs | **Keep** the 4 green ACT LEDs (GL3224 `LED_DRV`) and the PWR LED | They work with no host software. The IS31FL3236A starts in shutdown, so the RGB LEDs stay dark until the host program runs. |
+| Chain-out VBUS switch | **TPS2552DBVR** (C46506, SOT-23-6) | USB-C sources must keep VBUS off until a sink is detected. The second HD3SS3220's ID pin (open drain, low on attach) drives the active-low EN directly. Resistor-set current limit (set just above the 1.5 A advertised), reverse-current blocking, FAULT output. |
 | Chain length | **Up to 5 boards** on a host root port | Each board is one hub tier. Fewer if an external hub sits in between. |
 
 ### Hub port map (draft)
@@ -44,7 +45,8 @@ two-hub / mezzanine design on the `board-stacking` branch.
    - The 12 spare channels could drive an RGB status LED (e.g. chain position or power source) or stay unused.
 4. **USB-C chain output.**
    - A second HD3SS3220 with PORT set for DFP handles CC and the SuperSpeed mux.
-   - A VBUS source switch is enabled from its ID pin.
+   - A TPS2552 VBUS switch: EN from the HD3SS3220's ID pin, with a pull-up to +3V3 so VBUS stays off when nothing is attached. ILIM set just above 1.5 A. FAULT could go to a test point or an MCP2221A GP pin.
+   - Set the HD3SS3220's CURRENT_MODE strap to advertise 1.5 A (check the strap values in its datasheet).
 5. **USB-C power input (5 V / 3 A).** A sink-only USB-C port into the existing dual-input power path (TPS2121). The power input takes priority over host VBUS.
    - 5.1 kΩ Rd on CC1/CC2 gets 5 V from any charger. The charger's Rp says whether 3 A is allowed.
    - A CH224K footprint, DNP, set for 5 V. Fitting it gets 3 A from chargers that only offer it through PD. The Rd resistors and the CH224K must not both load CC: put the Rd resistors on 0 Ω-selectable pads, or use the CH224K's own Rd.
@@ -60,16 +62,15 @@ two-hub / mezzanine design on the `board-stacking` branch.
 
 | # | Decision | Options / notes |
 |---|---|---|
-| 1 | Chain-out VBUS switch | Current-limited load switch, sized for the 1.5 A advertised; check LCSC stock |
-| 2 | Power-path priority and behaviour | Power input over host VBUS. What the board does on host power alone: run anyway, or flag low power on an LED. |
-| 3 | Power budget | Measure Rev A (4 readers + 8 cards + hub) to confirm 5 V / 3 A is enough with margin |
-| 4 | Spare LED channels | RGB status LED on the 12 spare IS31FL3236A channels, or leave them unused |
-| 5 | Board size and shape | Keep 172 × 84 mm, or change it for the chain-out port, power input and LEDs |
-| 6 | Old stacking work | Remove `stacking.kicad_sch` and `tools/build_stacking.py` from main's working tree. The `board-stacking` branch keeps the history. |
+| 1 | Power-path priority and behaviour | Power input over host VBUS. What the board does on host power alone: run anyway, or flag low power on an LED. |
+| 2 | Power budget | Measure Rev A (4 readers + 8 cards + hub) to confirm 5 V / 3 A is enough with margin |
+| 3 | Spare LED channels | RGB status LED on the 12 spare IS31FL3236A channels, or leave them unused |
+| 4 | Board size and shape | Keep 172 × 84 mm, or change it for the chain-out port, power input and LEDs |
+| 5 | Old stacking work | Remove `stacking.kicad_sch` and `tools/build_stacking.py` from main's working tree. The `board-stacking` branch keeps the history. |
 
 ## To check before layout
 
 - Stock checked 2026-12-04 (JLC parts search): IS31FL3236A C246443 4,303; MCP2221A-I/ST C130462 342; SZYY1615RGB-B C3029071 87,923; ESD7104MUTAG C2987068 51,582; **CH224K C970725 0** (DNP, so OK for now).
-- Still to check: the second HD3SS3220 and the chain-out VBUS switch.
+- Also checked: HD3SS3220RNHR C165155 562 (2 per board now); TPS2552DBVR C46506 7,775.
 - USB5807C reference schematic: decoupling, VBUS_DET, RESET_N, SUSP_IND.
 - The MCP2221A's GP pins: spare GPIO, or an I²C activity indicator.
