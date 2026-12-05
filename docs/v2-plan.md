@@ -21,6 +21,7 @@ two-hub / mezzanine design on the `board-stacking` branch.
 | Chain-out VBUS on host power | **Off** | VBUS is only enabled when this board's own power input is present, so a chain never loads the computer's port. |
 | Board size | **Keep 172 × 84 mm**, Rev A's outline and mounting holes | Rev A's top-left and top-right areas (about 60 × 35 mm each) are empty, so the new circuits fit without growing the board. Enclosures and stands fit both revisions. |
 | Port placement | **All three USB-C ports on the top edge**: power in, upstream, chain-out | Cables all leave one side, and cards insert from the bottom edge. Upstream stays near Rev A's J1, so its USB 3 routing barely changes. |
+| Spare LED channels | **1 RGB status LED** (a 9th SZYY1615RGB-B, near the top edge). The remaining 9 channels are unused. | The host program can show board-level state: which board in a chain is which, errors, power source. Unused outputs left open or tied off as the IS31FL3236A datasheet says. |
 | Chain length | **Up to 5 boards** on a host root port | Each board is one hub tier. Fewer if an external hub sits in between. |
 
 ### Hub port map (draft)
@@ -46,7 +47,7 @@ two-hub / mezzanine design on the `board-stacking` branch.
    - Set the IS31FL3236A's channel current with its R_EXT resistor, and its I²C address with AD.
    - Pull-ups on SDA/SCL.
    - Spare MCP2221A GP pins: the IS31FL3236A's SDB (hardware shutdown), and possibly an I²C activity LED.
-   - The 12 spare channels could drive an RGB status LED (e.g. chain position or power source) or stay unused.
+   - Channels 25–27 drive an RGB status LED near the top edge. Channels 28–36 are unused (bring a few out to test pads if it's free).
 4. **USB-C chain output.**
    - A second HD3SS3220 with PORT set for DFP handles CC and the SuperSpeed mux.
    - A TPS2552 VBUS switch: EN from the HD3SS3220's ID pin, with a pull-up to +3V3 so VBUS stays off when nothing is attached. ILIM set to about 1 A. FAULT could go to a test point or an MCP2221A GP pin.
@@ -78,7 +79,7 @@ two-hub / mezzanine design on the `board-stacking` branch.
 | Top edge, centre | Upstream USB-C (J1) and HD3SS3220 (U1), as Rev A. USB-C power input in place of the barrel jack (J2), next to it. |
 | Centre | USB5807C in the TUSB8041's place, with the TPS2121 / buck / LDO power section around it as Rev A |
 | Top-right | Chain-out USB-C on the top edge, second HD3SS3220, TPS2552 |
-| Top-left | MCP2221A, IS31FL3236A, PWR_OK logic and the NEED POWER LED |
+| Top-left | MCP2221A, IS31FL3236A, PWR_OK logic, the NEED POWER LED and the RGB status LED |
 | Bottom half | Readers and sockets as Rev A. ESD7104s between each socket and its reader. RGB LEDs in the gaps between sockets, next to the ACT LEDs. |
 
 ## Still to decide
@@ -86,8 +87,7 @@ two-hub / mezzanine design on the `board-stacking` branch.
 | # | Decision | Options / notes |
 |---|---|---|
 | 1 | Power budget | Measure Rev A (4 readers + 8 cards + hub) to confirm 5 V / 3 A is enough with margin |
-| 2 | Spare LED channels | RGB status LED on the 12 spare IS31FL3236A channels, or leave them unused |
-| 3 | Old stacking work | Remove `stacking.kicad_sch` and `tools/build_stacking.py` from main's working tree. The `board-stacking` branch keeps the history. |
+| 2 | Old stacking work | Remove `stacking.kicad_sch` and `tools/build_stacking.py` from main's working tree. The `board-stacking` branch keeps the history. |
 
 ## To check before layout
 
