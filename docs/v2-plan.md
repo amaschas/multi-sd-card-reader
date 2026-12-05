@@ -22,6 +22,7 @@ two-hub / mezzanine design on the `board-stacking` branch.
 | Board size | **Keep 172 × 84 mm**, Rev A's outline and mounting holes | Rev A's top-left and top-right areas (about 60 × 35 mm each) are empty, so the new circuits fit without growing the board. Enclosures and stands fit both revisions. |
 | Port placement | **All three USB-C ports on the top edge**: power in, upstream, chain-out | Cables all leave one side, and cards insert from the bottom edge. Upstream stays near Rev A's J1, so its USB 3 routing barely changes. |
 | Spare LED channels | **1 RGB status LED** (a 9th SZYY1615RGB-B, near the top edge). The remaining 9 channels are unused. | The host program can show board-level state: which board in a chain is which, errors, power source. Unused outputs left open or tied off as the IS31FL3236A datasheet says. |
+| Old stacking work | **Archived on `board-stacking`** (commit 8f72955) | `stacking.kicad_sch` and `tools/build_stacking.py` were untracked. They're now committed there and removed from the working tree. |
 | Chain length | **Up to 5 boards** on a host root port | Each board is one hub tier. Fewer if an external hub sits in between. |
 
 ### Hub port map (draft)
@@ -87,7 +88,6 @@ two-hub / mezzanine design on the `board-stacking` branch.
 | # | Decision | Options / notes |
 |---|---|---|
 | 1 | Power budget | Measure Rev A (4 readers + 8 cards + hub) to confirm 5 V / 3 A is enough with margin |
-| 2 | Old stacking work | Remove `stacking.kicad_sch` and `tools/build_stacking.py` from main's working tree. The `board-stacking` branch keeps the history. |
 
 ## To check before layout
 
