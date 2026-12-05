@@ -19,6 +19,8 @@ two-hub / mezzanine design on the `board-stacking` branch.
 | Chain-out VBUS switch | **TPS2552DBVR** (C46506, SOT-23-6) | USB-C sources must keep VBUS off until a sink is detected. The second HD3SS3220's ID pin (open drain, low on attach) drives the active-low EN directly. Resistor-set current limit (about 1 A, for the default current advertised), reverse-current blocking, FAULT output. |
 | Host power only | **Refuse to start** | Hold the hub's RESET_N low unless the power input is present OR the upstream host advertises 1.5 A or more (HD3SS3220 OUT1/OUT2). Draw is estimated at 1–1.6 A, over a basic USB 3 port's 900 mA. |
 | Chain-out VBUS on host power | **Off** | VBUS is only enabled when this board's own power input is present, so a chain never loads the computer's port. |
+| Board size | **Keep 172 × 84 mm**, Rev A's outline and mounting holes | Rev A's top-left and top-right areas (about 60 × 35 mm each) are empty, so the new circuits fit without growing the board. Enclosures and stands fit both revisions. |
+| Port placement | **All three USB-C ports on the top edge**: power in, upstream, chain-out | Cables all leave one side, and cards insert from the bottom edge. Upstream stays near Rev A's J1, so its USB 3 routing barely changes. |
 | Chain length | **Up to 5 boards** on a host root port | Each board is one hub tier. Fewer if an external hub sits in between. |
 
 ### Hub port map (draft)
@@ -69,14 +71,23 @@ two-hub / mezzanine design on the `board-stacking` branch.
 
    Use `TestPoint_Pad_D1.0mm`/`D1.5mm` pads, plus Keystone 5015 loops for GND and the main rails. No test points on high-speed lines or crystals.
 
+### Floor plan (draft)
+
+| Area | Contents |
+|---|---|
+| Top edge, centre | Upstream USB-C (J1) and HD3SS3220 (U1), as Rev A. USB-C power input in place of the barrel jack (J2), next to it. |
+| Centre | USB5807C in the TUSB8041's place, with the TPS2121 / buck / LDO power section around it as Rev A |
+| Top-right | Chain-out USB-C on the top edge, second HD3SS3220, TPS2552 |
+| Top-left | MCP2221A, IS31FL3236A, PWR_OK logic and the NEED POWER LED |
+| Bottom half | Readers and sockets as Rev A. ESD7104s between each socket and its reader. RGB LEDs in the gaps between sockets, next to the ACT LEDs. |
+
 ## Still to decide
 
 | # | Decision | Options / notes |
 |---|---|---|
 | 1 | Power budget | Measure Rev A (4 readers + 8 cards + hub) to confirm 5 V / 3 A is enough with margin |
 | 2 | Spare LED channels | RGB status LED on the 12 spare IS31FL3236A channels, or leave them unused |
-| 3 | Board size and shape | Keep 172 × 84 mm, or change it for the chain-out port, power input and LEDs |
-| 4 | Old stacking work | Remove `stacking.kicad_sch` and `tools/build_stacking.py` from main's working tree. The `board-stacking` branch keeps the history. |
+| 3 | Old stacking work | Remove `stacking.kicad_sch` and `tools/build_stacking.py` from main's working tree. The `board-stacking` branch keeps the history. |
 
 ## To check before layout
 
