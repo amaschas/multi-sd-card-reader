@@ -87,7 +87,24 @@ two-hub / mezzanine design on the `board-stacking` branch.
 
 | # | Decision | Options / notes |
 |---|---|---|
-| 1 | Power budget | Measure Rev A (4 readers + 8 cards + hub) to confirm 5 V / 3 A is enough with margin |
+| 1 | Power budget | Measure Rev A (4 readers + 8 cards + hub) to confirm 5 V / 3 A is enough with margin. Estimate so far: about 1.2–1.6 A with all cards busy, about 3 A worst case by spec (see the README's power section). Rev B adds the USB5807C, MCP2221A, IS31FL3236A and up to 9 RGB LEDs. |
+| 2 | Readers per slot | Keep 2 slots per GL3224, or move to one single-slot GL3224 (QFN-32, C157357) per slot. See "Rev A findings" below. |
+
+## Rev A findings (2026-12-22)
+
+- **Two slots on one GL3224 take turns.** Each card gets 1 / (1/a + 1/b) of the two
+  solo speeds: two 91 MB/s cards would get about 45 MB/s each. Cards on different readers
+  are independent.
+- **A full board is limited by its 5 Gb/s upstream link either way** (about 400 MB/s,
+  about 4 cards at full speed). One reader per slot only helps when some slots are
+  empty, or to stop one slow or failing card holding up its neighbour.
+- **Getting all 8 slots to full speed needs a 10 Gb/s hub** (USB7206C / USB7216C),
+  which JLC barely stocks (0–14 pieces).
+- **The current upload station uses one reader per slot.** Each of its two 10-slot boxes
+  has three VIA Labs VL817 hubs (2109:0817) and ten Genesys 05e3:0764 single-slot readers
+  on one 5 Gb/s link to a Raspberry Pi 5. The exact reader chip isn't confirmed.
+- **The station's uploads are network-bound.** The overnight PG&E upload averaged about
+  15 MB/s (317.84 GB in 5 h 54 min over Wi-Fi), well below what one Rev A board reads.
 
 ## To check before layout
 
