@@ -1,4 +1,4 @@
-# v2 plan
+# v2 (Rev B) plan
 
 v2 starts from Rev A as ordered (main at `9675518`). It replaces the earlier
 two-hub / mezzanine design on the `board-stacking` branch.
